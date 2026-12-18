@@ -134,31 +134,31 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f34b7d; 
-  width: 27.845%;
+  width: 27.836%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 27.403%;
+  width: 27.422%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 14.972%;
+  width: 14.967%;
 " class="progress-item"></span><span style="
   background-color: #000080; 
-  width: 12.333%;
+  width: 12.329%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 3.890%;
+  width: 3.888%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 3.802%;
+  width: 3.805%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 2.124%;
+  width: 2.123%;
 " class="progress-item"></span><span style="
   background-color: #ff3e00; 
-  width: 2.079%;
+  width: 2.078%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 1.866%;
+  width: 1.865%;
 " class="progress-item"></span><span style="
   background-color: #7e7eff; 
   width: 1.103%;
@@ -176,7 +176,7 @@ div.ellipsis {
   width: 0.220%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
-  width: 0.201%;
+  width: 0.202%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
   width: 0.201%;
@@ -272,7 +272,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C++</span>
-  <span class="percent">27.85%</span>
+  <span class="percent">27.84%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -288,7 +288,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">27.40%</span>
+  <span class="percent">27.42%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -352,7 +352,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">3.80%</span>
+  <span class="percent">3.81%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
